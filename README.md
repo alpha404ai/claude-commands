@@ -81,4 +81,4 @@ Now `/morning` is a command.
 
 All commands: [official list](https://code.claude.com/docs/en/commands).
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
